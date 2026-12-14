@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 40" width="600" height="40">
+<title>divider</title>
+<style>.p{animation:p 4s linear infinite}@keyframes p{from{stroke-dashoffset:70}to{stroke-dashoffset:-700}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }</style>
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1b2a44" stroke-width=".6"/></pattern></defs>
+<rect width="600" height="40" rx="14" fill="#070b16"/><rect width="600" height="40" rx="14" fill="url(#g)" opacity=".55"/>
+<path d='M20 20H580' stroke='#1b2a44'/><path class='p' d='M20 20H580' stroke='#3ee6ff' stroke-width='2' stroke-dasharray='70 700'/><rect x='290' y='10' width='20' height='20' fill='#070b16' stroke='#9d8cff' transform='rotate(45 300 20)'/>
+<rect x=".5" y=".5" width="599" height="39" rx="14" fill="none" stroke="#1b2a44"/>
+</svg>

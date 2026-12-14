@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200">
+<title>Perception Lab outro</title>
+<style>.l{animation:l 9s ease infinite both}@keyframes l{0%{opacity:0}8%,90%{opacity:1}100%{opacity:0}}.c{animation:c 1s steps(1) infinite}@keyframes c{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }</style>
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1b2a44" stroke-width=".6"/></pattern></defs>
+<rect width="600" height="200" rx="14" fill="#070b16"/><rect width="600" height="200" rx="14" fill="url(#g)" opacity=".55"/>
+<text x='32' y='40' font-family='ui-monospace,SFMono-Regular,Consolas,Menlo,monospace' font-size='15' fill='#8aa0bd' xml:space='preserve' class='l' style='animation-delay:0.0s'>> saving tracks ........ done</text><text x='32' y='64' font-family='ui-monospace,SFMono-Regular,Consolas,Menlo,monospace' font-size='15' fill='#8aa0bd' xml:space='preserve' class='l' style='animation-delay:0.8s'>> parking sensors ...... done</text><text x='32' y='88' font-family='ui-monospace,SFMono-Regular,Consolas,Menlo,monospace' font-size='15' fill='#8aa0bd' xml:space='preserve' class='l' style='animation-delay:1.6s'>> lab status ........... standing by</text><text x='32' y='142' font-family='-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif' font-size='24' fill='#eaf6ff' xml:space='preserve' font-weight='700'>Come and look at the engineering.</text><text x='32' y='172' font-family='ui-monospace,SFMono-Regular,Consolas,Menlo,monospace' font-size='15' fill='#3ee6ff' xml:space='preserve' >github.com/saad-imran2891</text><rect class='c' x='266' y='159' width='9' height='17' fill='#3ee6ff'/>
+<rect x=".5" y=".5" width="599" height="199" rx="14" fill="none" stroke="#1b2a44"/>
+</svg>
